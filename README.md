@@ -17,7 +17,7 @@ get word timings with ElevenLabs transcription, render the sardoba-style video, 
    - chars entry: [name,x,fy,scale,flip,{opts}] ; name = stand (father), blue (son), woman, sack, slump, pray, red, bed. x 60..660, fy 1040, scale 1.0 father / .85 son.
      flip=1 -> faces RIGHT, flip=0 faces LEFT. Walking: opts {mode:"walk",vx:+-70,t0:0.4,t1:3.0}; vx>0 needs flip=1, vx<0 needs flip=0 (never moonwalk).
      Characters in a conversation must face each other. Idle opts {amp:0.8}. Only stand/blue/woman have walking legs and arms.
-   - `cover`: 2 title lines (UPPERCASE, <=16 chars per line); `audio`: /home/claude/work/nar.mp3; `music`: null.
+   - `cover`: 2 title lines (UPPERCASE, <=16 chars per line); `audio`: /home/claude/work/nar.mp3; `music`: "/home/claude/nam-sabr-media._/assets/music.mp3" (background track, mixed quietly under the voice).
 5. Preview first: `python3 /home/claude/h/build_story.py story.json /home/claude/work/out preview` and LOOK at preview.png and cover.jpg (faces vs direction, text fits, nothing overlapping).
 6. Full render: `python3 /home/claude/h/build_story.py story.json /home/claude/work/out` -> out/video.mp4, out/cover.jpg. Check ffprobe duration and that audio exists.
 7. Copy to this repo as `YYYY-MM-DD_HHMM.mp4` and `YYYY-MM-DD_HHMM.jpg`, append to stories.md, commit, push to main.
