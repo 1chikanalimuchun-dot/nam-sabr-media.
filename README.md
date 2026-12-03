@@ -22,5 +22,5 @@ get word timings with ElevenLabs transcription, render the sardoba-style video, 
 6. Full render: `python3 /home/claude/h/build_story.py story.json /home/claude/work/out` -> out/video.mp4, out/cover.jpg. Check ffprobe duration and that audio exists.
 7. Copy to this repo as `YYYY-MM-DD_HHMM.mp4` and `YYYY-MM-DD_HHMM.jpg`, append to stories.md, commit, push to main.
 8. Post: Windsor `execute_action` connector instagram, action create_video_post, account 17841458222097809, video_url/cover_url = raw.githubusercontent.com/1chikanalimuchun-dot/nam-sabr-media./main/<file> (note the trailing dot in the repo name),
-   caption = story gist + CTA + hashtags (#ota #oila #sabr #hikoya #motivatsiya #uzbekistan #reels). Cover logo always bottom center.
+   caption = story gist + CTA + a last line "Telegram: t.me/nam_sabr" + hashtags (#ota #oila #sabr #hikoya #motivatsiya #uzbekistan #reels). Cover logo always bottom center.
 9. Tell the user what was posted (title, time, media id) and any problem.
