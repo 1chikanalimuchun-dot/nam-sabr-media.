@@ -5,3 +5,4 @@
 - 2026-12-04: "Otamning eski velosipedi" (ota mashina orzusini o'g'lining o'qishiga almashtirdi; fidoyilik)
 - 2026-12-05: "Otamning yamoq kurtkasi" (ota o'zi yamoq kurtka kiyib, o'g'liga har qish yangisini oldi; fidoyilik)
 - 2026-12-05: "Otamning qo'ng'irog'i" (ota har kuni o'g'lining qo'ng'irog'ini kutadi; ota-onaga vaqt ajratish)
+- 2026-12-06: "Otamning yorilgan qo'llari" (bola otasining qo'llaridan uyalardi; ular eng iliq qo'llar ekanini angladi; ota mehnatini qadrlash)
