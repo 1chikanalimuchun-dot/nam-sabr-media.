@@ -6,6 +6,7 @@ import build3 as B3, build5 as B5
 from build3 import W,H,sprite,build_scene,with_clouds
 import build2 as B2
 import scenes6 as S6
+import scenes7 as S7
 import arms as AR
 import json
 STORY=json.load(open(sys.argv[1]))
@@ -119,7 +120,7 @@ def render_frame(scs,t):
         ov=subtitle(t)
         if ov is not None: im.alpha_composite(ov)
     return np.array(im.convert('RGB'))
-NEWSCN=[getattr(S6,sc['scene']) for sc in STORY['scenes']]
+NEWSCN=[S7.SCN7[sc['scene']] if sc['scene'] in S7.SCN7 else getattr(S6,sc['scene']) for sc in STORY['scenes']]
 def make_cover(scs,path):
     f=compose(0,scs[0],0.3); im=Image.fromarray(f).convert('RGBA')
     g=np.zeros((H,W,4),np.uint8)

@@ -6,3 +6,4 @@
 - 2026-12-05: "Otamning yamoq kurtkasi" (ota o'zi yamoq kurtka kiyib, o'g'liga har qish yangisini oldi; fidoyilik)
 - 2026-12-05: "Otamning qo'ng'irog'i" (ota har kuni o'g'lining qo'ng'irog'ini kutadi; ota-onaga vaqt ajratish)
 - 2026-12-06: "Otamning yorilgan qo'llari" (bola otasining qo'llaridan uyalardi; ular eng iliq qo'llar ekanini angladi; ota mehnatini qadrlash)
+- 2026-12-06: "Sabr daraxti" (bobo va ko'chat; sabr, katta narsalar sekin o'sadi)

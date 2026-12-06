@@ -73,8 +73,17 @@ def T8():
 def T9():
     g=G(); g.grad(0,1010,'#8a6a4a','#5a4128'); g.rect(0,1010,W,H,'#3f2d1b')
     g.circ(360,560,205,'#4a2e1a'); g.circ(360,560,185,'#efe6d0')
-    for i in range(12):
-        a=i*math.pi/6; g.line([(360+160*math.sin(a),560-160*math.cos(a)),(360+176*math.sin(a),560-176*math.cos(a))],5,'#2a2a30')
+    from PIL import ImageFont
+    CF=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf',44*SS)
+    for i in range(1,13):
+        a=i*math.pi/6
+        g.d.text(((360+138*math.sin(a))*SS,(560-138*math.cos(a))*SS),str(i),font=CF,fill=hexc('#2a2a30')+(255,),anchor='mm')
+    for i in range(60):
+        if i%5==0: continue
+        a=i*math.pi/30; g.line([(360+172*math.sin(a),560-172*math.cos(a)),(360+180*math.sin(a),560-180*math.cos(a))],2,'#6a6a70')
+    g.line([(360,560),(360+85*math.sin(math.radians(300)),560-85*math.cos(math.radians(300)))],9,'#2a2a30')
+    g.line([(360,560),(360+120*math.sin(math.radians(60)),560-120*math.cos(math.radians(60)))],6,'#2a2a30')
+    g.circ(360,560,10,'#2a2a30')
     return fin(g,glow=(360,560,380,'#ffd890',.2))
 def T10():
     g=G(); g.grad(0,1010,'#d2bd96','#a58a5e'); g.rect(0,1010,W,H,'#6a4f30')
