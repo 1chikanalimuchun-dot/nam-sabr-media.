@@ -8,3 +8,4 @@
 - 2026-12-06: "Otamning yorilgan qo'llari" (bola otasining qo'llaridan uyalardi; ular eng iliq qo'llar ekanini angladi; ota mehnatini qadrlash)
 - 2026-12-06: "Sabr daraxti" (bobo va ko'chat; sabr, katta narsalar sekin o'sadi)
 - 2026-12-06: "Ustozimning sabri" (matematika ustozi sabr bilan o'quvchiga ishonch berdi; ustozga hurmat)
+- 2026-12-07: "Halol non" (novvoy ortiqcha pulni qaytardi; halol mehnat, halollik)
