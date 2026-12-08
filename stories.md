@@ -10,3 +10,4 @@
 - 2026-12-06: "Ustozimning sabri" (matematika ustozi sabr bilan o'quvchiga ishonch berdi; ustozga hurmat)
 - 2026-12-07: "Halol non" (novvoy ortiqcha pulni qaytardi; halol mehnat, halollik)
 - 2026-12-07: "Qo'shni eshigi" (qo'shni kampir non bilan eshik qoqdi; mahalla, qo'shnichilik)
+- 2026-12-08: "Yomg'irdagi do'st" (yomg'irda soyabon bergan sinfdosh; haqiqiy do'st qiyin kunda bilinadi; do'stlik)
