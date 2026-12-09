@@ -13,3 +13,4 @@
 - 2026-12-08: "Yomg'irdagi do'st" (yomg'irda soyabon bergan sinfdosh; haqiqiy do'st qiyin kunda bilinadi; do'stlik)
 - 2026-12-08: "Buvimning shukri" (buvi nonni o'pib ko'ziga suradi; ocharchilikni ko'rgan; shukr va bor narsaning qadri; shukr)
 - 2026-12-09: "Akamning kechirimi" (ikki aka yillar gaplashmadi; kasal akasiga borib quchoqlashdi; kechirim kuchdir; kechirimlilik)
+- 2026-12-09: "Bozordagi yordam" (bola bozorda cholga indamay yordam berdi; begonaga yordam)
